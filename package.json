@@ -1,0 +1,50 @@
+{
+  "name": "n8n-nodes-socialmediascraper",
+  "version": "1.0.1",
+  "description": "Official n8n community node for Social Media Scraper (socialmediascraper.org) \u2014 scrape TikTok, Instagram, YouTube transcripts, Reddit & Meta/TikTok/LinkedIn Ad Libraries across 25 platforms in n8n.",
+  "license": "MIT",
+  "homepage": "https://socialmediascraper.org/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/socialmediascraper-org/n8n-nodes-socialmediascraper.git"
+  },
+  "bugs": {
+    "url": "https://github.com/socialmediascraper-org/n8n-nodes-socialmediascraper/issues"
+  },
+  "author": {
+    "name": "Social Media Scraper",
+    "email": "support@socialmediascraper.org",
+    "url": "https://socialmediascraper.org/"
+  },
+  "keywords": [
+    "n8n-community-node-package",
+    "n8n",
+    "socialmediascraper",
+    "tiktok-scraper",
+    "instagram-scraper",
+    "youtube-transcript",
+    "meta-ad-library",
+    "reddit",
+    "social-media-api"
+  ],
+  "main": "index.js",
+  "files": [
+    "dist",
+    "index.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "n8n": {
+    "n8nNodesApiVersion": 1,
+    "credentials": [
+      "dist/credentials/SocialMediaScraperApi.credentials.js"
+    ],
+    "nodes": [
+      "dist/nodes/SocialMediaScraper/SocialMediaScraper.node.js"
+    ]
+  },
+  "scripts": {
+    "test": "node ./test.cjs"
+  },
+  "dependencies": {}
+}
